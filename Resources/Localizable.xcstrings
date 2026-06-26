@@ -167876,6 +167876,27 @@
         "ja": { "stringUnit": { "state": "translated", "value": "低電力: オフ" } }
       }
     },
+    "sleepyMode.button.lockMac": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Lock Mac" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "Mac をロック" } }
+      }
+    },
+    "sleepyMode.settings.securityNote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "About security" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "セキュリティについて" } }
+      }
+    },
+    "sleepyMode.settings.securityNote.subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Sleepy Mode is a screensaver, not a lock — any key or click wakes it. For real security, use the “Lock Mac” button in the scene, which engages the actual macOS login lock." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "おやすみモードはロックではなくスクリーンセーバーです（任意のキーやクリックで解除）。本当のセキュリティが必要な場合は、画面内の「Mac をロック」ボタンを使うと、実際の macOS ログインロックがかかります。" } }
+      }
+    },
     "sleepyMode.dismissHint": {
       "extractionState": "manual",
       "localizations": {
