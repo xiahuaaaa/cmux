@@ -1824,6 +1824,42 @@ struct ContentView: View {
             .allowsHitTesting(sidebarSelectionState.selection == .tabs)
             .accessibilityHidden(sidebarSelectionState.selection != .tabs)
 
+            HomeDashboardView(
+                workspaces: tabManager.tabs,
+                onSelectWorkspace: { workspaceId in
+                    tabManager.selectedTabId = workspaceId
+                    sidebarSelectionState.selection = .tabs
+                },
+                onNewWorkspace: {
+                    if AppDelegate.shared?.performNewWorkspaceAction(
+                        tabManager: tabManager,
+                        debugSource: "home.newWorkspace"
+                    ) == true {
+                        sidebarSelectionState.selection = .tabs
+                    }
+                },
+                onNewBrowser: {
+                    if AppDelegate.shared?.performNewBrowserWorkspaceAction(
+                        tabManager: tabManager,
+                        debugSource: "home.newBrowser"
+                    ) == true {
+                        sidebarSelectionState.selection = .tabs
+                    }
+                },
+                onOpenCommandPalette: {
+                    AppDelegate.shared?.requestCommandPaletteCommands(
+                        preferredWindow: observedWindow,
+                        source: "home.commandPalette"
+                    )
+                },
+                onOpenSettings: {
+                    AppDelegate.shared?.openPreferencesWindow(debugSource: "home.settings")
+                }
+            )
+            .opacity(sidebarSelectionState.selection == .home ? 1 : 0)
+            .allowsHitTesting(sidebarSelectionState.selection == .home)
+            .accessibilityHidden(sidebarSelectionState.selection != .home)
+
             NotificationsPage(selection: $sidebarSelectionState.selection)
                 .opacity(sidebarSelectionState.selection == .notifications ? 1 : 0)
                 .allowsHitTesting(sidebarSelectionState.selection == .notifications)
@@ -2012,6 +2048,7 @@ struct ContentView: View {
             notificationStore: TerminalNotificationStore.shared,
             viewModel: fullscreenControlsViewModel,
             onToggleSidebar: { sidebarState.toggle() },
+            onShowHome: showHome,
             onToggleNotifications: { [fullscreenControlsViewModel] in
                 AppDelegate.shared?.toggleNotificationsPopover(
                     animated: true,
@@ -2037,6 +2074,10 @@ struct ContentView: View {
             visibilityMode: .alwaysVisible
         )
         .offset(y: -TitlebarControlsVisualMetrics.verticalLift)
+    }
+
+    private func showHome() {
+        sidebarSelectionState.selection = .home
     }
 
     /// Intrinsic width of ``fullscreenControls`` for the current controls style.
@@ -10635,6 +10676,9 @@ struct VerticalTabsSidebar: View {
                         HiddenTitlebarSidebarControlsView(
                             notificationStore: notificationStore,
                             onToggleSidebar: onToggleSidebar,
+                            onShowHome: {
+                                selection = .home
+                            },
                             onToggleNotifications: { anchorView in
                                 AppDelegate.shared?.toggleNotificationsPopover(
                                     animated: true,
@@ -10903,6 +10947,9 @@ struct VerticalTabsSidebar: View {
                     HiddenTitlebarSidebarControlsView(
                         notificationStore: notificationStore,
                         onToggleSidebar: onToggleSidebar,
+                        onShowHome: {
+                            selection = .home
+                        },
                         onToggleNotifications: { anchorView in
                             AppDelegate.shared?.toggleNotificationsPopover(
                                 animated: true,
@@ -16122,7 +16169,270 @@ private struct ExtensionSidebarBrowserStackEndDropDelegate: DropDelegate {
     }
 }
 
+private struct HomeDashboardView: View {
+    let workspaces: [Workspace]
+    let onSelectWorkspace: (UUID) -> Void
+    let onNewWorkspace: () -> Void
+    let onNewBrowser: () -> Void
+    let onOpenCommandPalette: () -> Void
+    let onOpenSettings: () -> Void
+
+    private var recentWorkspaces: ArraySlice<Workspace> {
+        workspaces.prefix(6)
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
+                HomeHeaderView(
+                    title: String(localized: "home.title", defaultValue: "Home"),
+                    subtitle: String(localized: "home.subtitle", defaultValue: "Graphical overview")
+                )
+                HomeActionGridView(
+                    actions: [
+                        HomeAction(
+                            id: "newWorkspace",
+                            title: String(localized: "home.action.newWorkspace.title", defaultValue: "New Workspace"),
+                            subtitle: String(localized: "home.action.newWorkspace.subtitle", defaultValue: "Terminal workspace"),
+                            systemImage: "terminal",
+                            tint: Color(nsColor: .systemGreen),
+                            action: onNewWorkspace
+                        ),
+                        HomeAction(
+                            id: "newBrowser",
+                            title: String(localized: "home.action.newBrowser.title", defaultValue: "Browser"),
+                            subtitle: String(localized: "home.action.newBrowser.subtitle", defaultValue: "Browser workspace"),
+                            systemImage: "globe",
+                            tint: Color(nsColor: .systemBlue),
+                            action: onNewBrowser
+                        ),
+                        HomeAction(
+                            id: "commandPalette",
+                            title: String(localized: "home.action.commandPalette.title", defaultValue: "Command Palette"),
+                            subtitle: String(localized: "home.action.commandPalette.subtitle", defaultValue: "Commands and workspaces"),
+                            systemImage: "command",
+                            tint: Color(nsColor: .systemPurple),
+                            action: onOpenCommandPalette
+                        ),
+                        HomeAction(
+                            id: "settings",
+                            title: String(localized: "home.action.settings.title", defaultValue: "Settings"),
+                            subtitle: String(localized: "home.action.settings.subtitle", defaultValue: "Preferences"),
+                            systemImage: "gearshape",
+                            tint: Color(nsColor: .systemOrange),
+                            action: onOpenSettings
+                        ),
+                    ]
+                )
+
+                if !recentWorkspaces.isEmpty {
+                    HomeWorkspaceSectionView(
+                        title: String(localized: "home.section.workspaces", defaultValue: "Workspaces"),
+                        workspaces: recentWorkspaces,
+                        onSelectWorkspace: onSelectWorkspace
+                    )
+                }
+            }
+            .frame(maxWidth: 900, alignment: .leading)
+            .padding(.horizontal, 32)
+            .padding(.vertical, 34)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background {
+            LinearGradient(
+                colors: [
+                    Color(nsColor: .windowBackgroundColor),
+                    Color(nsColor: .controlBackgroundColor).opacity(0.65),
+                ],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
+            )
+            .ignoresSafeArea()
+        }
+        .accessibilityIdentifier("HomeDashboardView")
+    }
+}
+
+private struct HomeHeaderView: View {
+    let title: String
+    let subtitle: String
+
+    var body: some View {
+        HStack(spacing: 14) {
+            Image(systemName: "house.fill")
+                .font(.system(size: 24, weight: .semibold))
+                .foregroundStyle(.white)
+                .frame(width: 48, height: 48)
+                .background(
+                    RoundedRectangle(cornerRadius: 8, style: .continuous)
+                        .fill(Color(nsColor: .systemBlue))
+                )
+
+            VStack(alignment: .leading, spacing: 3) {
+                Text(title)
+                    .cmuxFont(size: 28, weight: .bold)
+                    .foregroundStyle(.primary)
+                Text(subtitle)
+                    .cmuxFont(size: 13, weight: .medium)
+                    .foregroundStyle(.secondary)
+            }
+        }
+    }
+}
+
+private struct HomeAction: Identifiable {
+    let id: String
+    let title: String
+    let subtitle: String
+    let systemImage: String
+    let tint: Color
+    let action: () -> Void
+}
+
+private struct HomeActionGridView: View {
+    let actions: [HomeAction]
+
+    private let columns = [
+        GridItem(.adaptive(minimum: 190, maximum: 260), spacing: 12, alignment: .top)
+    ]
+
+    var body: some View {
+        LazyVGrid(columns: columns, alignment: .leading, spacing: 12) {
+            ForEach(actions) { action in
+                Button(action: action.action) {
+                    HomeActionCardView(action: action)
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+}
+
+private struct HomeActionCardView: View {
+    let action: HomeAction
+    @State private var isHovering = false
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: action.systemImage)
+                .font(.system(size: 17, weight: .semibold))
+                .foregroundStyle(action.tint)
+                .frame(width: 34, height: 34)
+                .background(
+                    RoundedRectangle(cornerRadius: 7, style: .continuous)
+                        .fill(action.tint.opacity(0.14))
+                )
+
+            VStack(alignment: .leading, spacing: 3) {
+                Text(action.title)
+                    .cmuxFont(size: 13, weight: .semibold)
+                    .foregroundStyle(.primary)
+                    .lineLimit(1)
+                Text(action.subtitle)
+                    .cmuxFont(size: 11, weight: .regular)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(2)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+
+            Spacer(minLength: 4)
+        }
+        .padding(12)
+        .frame(minHeight: 70)
+        .background(
+            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                .fill(Color(nsColor: .controlBackgroundColor).opacity(isHovering ? 0.88 : 0.66))
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                .stroke(Color(nsColor: .separatorColor).opacity(isHovering ? 0.85 : 0.45), lineWidth: 1)
+        )
+        .contentShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .onHover { isHovering = $0 }
+    }
+}
+
+private struct HomeWorkspaceSectionView: View {
+    let title: String
+    let workspaces: ArraySlice<Workspace>
+    let onSelectWorkspace: (UUID) -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text(title)
+                .cmuxFont(size: 13, weight: .semibold)
+                .foregroundStyle(.secondary)
+
+            VStack(spacing: 8) {
+                ForEach(workspaces) { workspace in
+                    Button {
+                        onSelectWorkspace(workspace.id)
+                    } label: {
+                        HomeWorkspaceRowView(
+                            title: workspace.customTitle ?? workspace.title,
+                            directory: workspace.currentDirectory
+                        )
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
+    }
+}
+
+private struct HomeWorkspaceRowView: View {
+    let title: String
+    let directory: String
+    @State private var isHovering = false
+
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "rectangle.stack")
+                .font(.system(size: 14, weight: .semibold))
+                .foregroundStyle(Color(nsColor: .systemTeal))
+                .frame(width: 28, height: 28)
+                .background(
+                    RoundedRectangle(cornerRadius: 7, style: .continuous)
+                        .fill(Color(nsColor: .systemTeal).opacity(0.13))
+                )
+
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .cmuxFont(size: 12, weight: .semibold)
+                    .foregroundStyle(.primary)
+                    .lineLimit(1)
+                if !directory.isEmpty {
+                    Text(directory)
+                        .cmuxFont(size: 11, weight: .regular)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                        .truncationMode(.middle)
+                }
+            }
+
+            Spacer()
+
+            Image(systemName: "chevron.right")
+                .font(.system(size: 11, weight: .semibold))
+                .foregroundStyle(.tertiary)
+        }
+        .padding(.horizontal, 12)
+        .padding(.vertical, 10)
+        .background(
+            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                .fill(Color(nsColor: .controlBackgroundColor).opacity(isHovering ? 0.78 : 0.48))
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                .stroke(Color(nsColor: .separatorColor).opacity(isHovering ? 0.75 : 0.32), lineWidth: 1)
+        )
+        .contentShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .onHover { isHovering = $0 }
+    }
+}
+
 enum SidebarSelection {
+    case home
     case tabs
     case notifications
 }

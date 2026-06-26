@@ -3996,6 +3996,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCent
             )
 
             switch context.sidebarSelectionState.selection {
+            case .home:
+                hasher.combine(2)
             case .tabs:
                 hasher.combine(0)
             case .notifications:
@@ -6632,6 +6634,44 @@ final class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCent
             return true
         }
         for fallbackContext in Array(mainWindowContexts.values) where toggle(fallbackContext) {
+            return true
+        }
+        return false
+    }
+
+    @discardableResult
+    func showHomeInActiveMainWindow(preferredWindow: NSWindow? = nil) -> Bool {
+        func showHome(_ context: MainWindowContext) -> Bool {
+            guard let window = resolvedWindow(for: context) else {
+                discardOrphanedMainWindowContext(context)
+                return false
+            }
+            setActiveMainWindow(window)
+            context.sidebarSelectionState.selection = .home
+            return true
+        }
+
+        if let preferredWindow,
+           let preferredContext = contextForMainTerminalWindow(preferredWindow),
+           showHome(preferredContext) {
+            return true
+        }
+        if let keyWindow = shortcutRoutingKeyWindow,
+           let keyContext = contextForMainTerminalWindow(keyWindow),
+           showHome(keyContext) {
+            return true
+        }
+        if let mainWindow = NSApp.mainWindow,
+           let mainContext = contextForMainTerminalWindow(mainWindow),
+           showHome(mainContext) {
+            return true
+        }
+        if let activeManager = tabManager,
+           let activeContext = mainWindowContexts.values.first(where: { $0.tabManager === activeManager }),
+           showHome(activeContext) {
+            return true
+        }
+        for fallbackContext in Array(mainWindowContexts.values) where showHome(fallbackContext) {
             return true
         }
         return false
@@ -12123,6 +12163,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCent
         guard let path = env["CMUX_UI_TEST_MULTI_WINDOW_NOTIF_PATH"], !path.isEmpty else { return }
         let sidebarSelectionString: String = {
             switch sidebarSelection {
+            case .home: return "home"
             case .tabs: return "tabs"
             case .notifications: return "notifications"
             }
