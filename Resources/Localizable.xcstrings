@@ -92639,274 +92639,274 @@
         }
       }
     },
-    "emptyPanel.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empty Panel"
+    "emptyPanel.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty Panel"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "空のパネル"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空のパネル"
           }
         }
       }
     },
-    "projectSchemes.badge.personal" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "personal"
+    "projectSchemes.badge.personal": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "personal"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "個人"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "個人"
           }
         }
       }
     },
-    "projectSchemes.badge.shared" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "shared"
+    "projectSchemes.badge.shared": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "shared"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "共有"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有"
           }
         }
       }
     },
-    "projectSchemes.detail.archiveTarget" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Archive target"
+    "projectSchemes.detail.archiveTarget": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive target"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アーカイブターゲット"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アーカイブターゲット"
           }
         }
       }
     },
-    "projectSchemes.detail.environment" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Environment"
+    "projectSchemes.detail.environment": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Environment"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "環境"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "環境"
           }
         }
       }
     },
-    "projectSchemes.detail.launchArguments" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Launch arguments"
+    "projectSchemes.detail.launchArguments": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Launch arguments"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "起動引数"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起動引数"
           }
         }
       }
     },
-    "projectSchemes.detail.profileTarget" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profile target"
+    "projectSchemes.detail.profileTarget": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile target"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロファイルターゲット"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロファイルターゲット"
           }
         }
       }
     },
-    "projectSchemes.detail.runTarget" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Run target"
+    "projectSchemes.detail.runTarget": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run target"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "実行ターゲット"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行ターゲット"
           }
         }
       }
     },
-    "projectSchemes.detail.testTargets" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test targets"
+    "projectSchemes.detail.testTargets": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test targets"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "テストターゲット"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テストターゲット"
           }
         }
       }
     },
-    "projectSchemes.detail.visibility" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visibility"
+    "projectSchemes.detail.visibility": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visibility"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "表示範囲"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示範囲"
           }
         }
       }
     },
-    "projectSchemes.detail.visibilityPersonal" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Personal (current user)"
+    "projectSchemes.detail.visibilityPersonal": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal (current user)"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "個人（現在のユーザー）"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "個人（現在のユーザー）"
           }
         }
       }
     },
-    "projectSchemes.detail.visibilityShared" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Shared"
+    "projectSchemes.detail.visibilityShared": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shared"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "共有"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有"
           }
         }
       }
     },
-    "projectSchemes.empty.hint" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pick a scheme on the left to inspect its run / test / profile / archive targets and launch settings."
+    "projectSchemes.empty.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a scheme on the left to inspect its run / test / profile / archive targets and launch settings."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "左側のスキームを選択して、実行 / テスト / プロファイル / アーカイブのターゲットと起動設定を確認します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左側のスキームを選択して、実行 / テスト / プロファイル / アーカイブのターゲットと起動設定を確認します。"
           }
         }
       }
     },
-    "projectSchemes.empty.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select a scheme"
+    "projectSchemes.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a scheme"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スキームを選択"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキームを選択"
           }
         }
       }
     },
-    "projectSchemes.row.runFormat" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "run: %@"
+    "projectSchemes.row.runFormat": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "run: %@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "実行: %@"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行: %@"
           }
         }
       }
     },
-    "projectSchemes.row.testFormat" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "test: %d"
+    "projectSchemes.row.testFormat": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "test: %d"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "テスト: %d"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テスト: %d"
           }
         }
       }
@@ -167089,13 +167089,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click or press any key to wake"
+            "value": "Press any key to wake (click the characters to play)"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "クリックまたはキーを押すと解除します"
+            "value": "任意のキーで解除（キャラクターをクリックすると遊べます）"
           }
         }
       }
@@ -167732,169 +167732,409 @@
     "sleepyMode.settings.pets": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Agent pets" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "エージェントペット" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent pets"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントペット"
+          }
+        }
       }
     },
     "sleepyMode.settings.pets.subtitle": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Walks one cute pet for every Claude, Codex, and OpenCode agent you have running." } },
-        "ja": { "stringUnit": { "state": "translated", "value": "実行中の Claude・Codex・OpenCode エージェントごとに、かわいいペットを歩かせます。" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walks one cute pet for every Claude, Codex, and OpenCode agent you have running."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行中の Claude・Codex・OpenCode エージェントごとに、かわいいペットを歩かせます。"
+          }
+        }
       }
     },
     "command.sleepyMode.title": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Sleepy Mode" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "おやすみモード" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleepy Mode"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "おやすみモード"
+          }
+        }
       }
     },
     "command.sleepyMode.subtitle": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "View" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "表示" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示"
+          }
+        }
       }
     },
     "sleepyMode.button.sleepDisplay": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Sleep Display" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "ディスプレイをスリープ" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleep Display"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスプレイをスリープ"
+          }
+        }
       }
     },
     "sleepyMode.button.energy": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Energy" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "エネルギー" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エネルギー"
+          }
+        }
       }
     },
     "sleepyMode.energy.automatic": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Automatic" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "自動" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動"
+          }
+        }
       }
     },
     "sleepyMode.energy.low": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Low Power" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "低電力" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Low Power"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低電力"
+          }
+        }
       }
     },
     "sleepyMode.energy.high": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "High Power" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "高性能" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High Power"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高性能"
+          }
+        }
       }
     },
     "sleepyMode.button.exit": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Exit" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "終了" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了"
+          }
+        }
       }
     },
     "sleepyMode.theme.custom": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Custom" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "カスタム" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタム"
+          }
+        }
       }
     },
     "sleepyMode.glow.custom": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Custom" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "カスタム" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタム"
+          }
+        }
       }
     },
     "sleepyMode.color.face": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Face" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "顔" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顔"
+          }
+        }
       }
     },
     "sleepyMode.color.cap": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Nightcap" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "ナイトキャップ" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nightcap"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ナイトキャップ"
+          }
+        }
       }
     },
     "sleepyMode.color.blush": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Blush" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "ほお" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blush"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほお"
+          }
+        }
       }
     },
     "sleepyMode.color.eyes": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Eyes" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "目" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eyes"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目"
+          }
+        }
       }
     },
     "sleepyMode.color.logo": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Logo" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "ロゴ" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ロゴ"
+          }
+        }
       }
     },
     "sleepyMode.color.background": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Background" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "背景" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Background"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景"
+          }
+        }
       }
     },
     "sleepyMode.keepAwake": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Mac staying awake" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "Mac は起きたまま" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac staying awake"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac は起きたまま"
+          }
+        }
       }
     },
     "sleepyMode.button.lowPowerOn": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Low Power: On" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "低電力: オン" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Low Power: On"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低電力: オン"
+          }
+        }
       }
     },
     "sleepyMode.button.lowPowerOff": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Low Power: Off" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "低電力: オフ" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Low Power: Off"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低電力: オフ"
+          }
+        }
       }
     },
     "sleepyMode.button.lockMac": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Lock Mac" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "Mac をロック" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac をロック"
+          }
+        }
       }
     },
     "sleepyMode.settings.securityNote": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "About security" } },
-        "ja": { "stringUnit": { "state": "translated", "value": "セキュリティについて" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About security"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "セキュリティについて"
+          }
+        }
       }
     },
     "sleepyMode.settings.securityNote.subtitle": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Sleepy Mode is a screensaver, not a lock — any key or click wakes it. For real security, use the “Lock Mac” button in the scene, which engages the actual macOS login lock." } },
-        "ja": { "stringUnit": { "state": "translated", "value": "おやすみモードはロックではなくスクリーンセーバーです（任意のキーやクリックで解除）。本当のセキュリティが必要な場合は、画面内の「Mac をロック」ボタンを使うと、実際の macOS ログインロックがかかります。" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleepy Mode is a screensaver, not a lock — any key wakes it. For real security, use the “Lock Mac” button in the scene, which engages the actual macOS login lock."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "おやすみモードはロックではなくスクリーンセーバーです（任意のキーで解除）。本当のセキュリティが必要な場合は、画面内の「Mac をロック」ボタンを使うと、実際の macOS ログインロックがかかります。"
+          }
+        }
       }
     },
     "sleepyMode.dismissHint": {
