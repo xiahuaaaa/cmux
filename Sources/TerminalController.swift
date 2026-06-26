@@ -1682,6 +1682,9 @@ class TerminalController {
 
 
 #if DEBUG
+        case "show_home":
+            return showHome()
+
         case "send_workspace":
             return sendInputToWorkspace(args)
 
@@ -10062,6 +10065,7 @@ class TerminalController {
           sidebar_overlay_gate [active|inactive] - Return true/false if sidebar outside-drop overlay would capture (test-only)
           terminal_drop_overlay_probe [deferred|direct] - Trigger focused terminal drop-overlay show path and report animation counts (test-only)
           activate_app                    - Bring app + main window to front (test-only)
+          show_home                       - Show the Home interface (test-only)
           send_workspace <workspace_id> <text> - Send text to a workspace's selected terminal (test-only)
           is_terminal_focused <id|idx>    - Return true/false if terminal surface is first responder (test-only)
           read_terminal_text [id|idx]     - Read visible terminal text (base64, test-only)
@@ -10235,6 +10239,14 @@ class TerminalController {
             _ = AppDelegate.shared?.activateMainWindowFromSocket()
         }
         return "OK"
+    }
+
+    func showHome() -> String {
+        var didShow = false
+        v2MainSync {
+            didShow = AppDelegate.shared?.showHomeInActiveMainWindow() == true
+        }
+        return didShow ? "OK" : "ERROR: No main window"
     }
 
     private func simulateType(_ args: String) -> String {
