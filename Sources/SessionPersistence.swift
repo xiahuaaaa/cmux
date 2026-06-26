@@ -206,11 +206,14 @@ struct SessionDisplaySnapshot: Codable, Sendable {
 }
 
 enum SessionSidebarSelection: String, Codable, Sendable, Equatable {
+    case home
     case tabs
     case notifications
 
     init(selection: SidebarSelection) {
         switch selection {
+        case .home:
+            self = .home
         case .tabs:
             self = .tabs
         case .notifications:
@@ -220,6 +223,8 @@ enum SessionSidebarSelection: String, Codable, Sendable, Equatable {
 
     var sidebarSelection: SidebarSelection {
         switch self {
+        case .home:
+            return .home
         case .tabs:
             return .tabs
         case .notifications:
